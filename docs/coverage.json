@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-11-17T07:53:46.544197+00:00",
+  "generated_utc": "2026-12-08T01:58:18.550610+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
-  "channels_with_real_programmes": 40,
-  "programmes": 3190,
+  "channels_with_real_programmes": 41,
+  "programmes": 3104,
   "programmes_by_source": {
-    "Arabic elCinema": 449,
-    "IPTV EPG Egypt": 975,
-    "nilesat-grab.xml": 1766
+    "Arabic elCinema": 610,
+    "IPTV EPG Egypt": 602,
+    "nilesat-grab.xml": 1892
   },
   "feed_errors": {},
   "uncovered_names": [
@@ -298,6 +298,7 @@
     "Dabanga TV",
     "Dahab drama tv",
     "Daystar",
+    "Dijlah TV HD",
     "Dijlah Zaman TV HD",
     "Diwan",
     "Dolly Alyoom",
@@ -491,7 +492,6 @@
     "Misr Al Zera3eya",
     "Misr ElBald",
     "Misr Quran Kareem",
-    "Mix",
     "Mix Bel Araby",
     "Mix One",
     "Modern Mti",
@@ -533,8 +533,6 @@
     "Oman TV General SD",
     "Oman TV Live HD",
     "Oman TV Sport HD",
-    "One Drama",
-    "One Movies",
     "Oyoun AlWatan",
     "PAYAM TV HD",
     "Palestine",
@@ -593,6 +591,7 @@
     "SUBORO TV",
     "SUHAIL TV",
     "SYRIA TV HD",
+    "Sada El Balad 2",
     "Sada ElBalad 3",
     "Sahar Kurdi",
     "Samira TV",
