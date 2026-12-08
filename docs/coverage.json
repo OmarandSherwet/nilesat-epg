@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-08T01:58:18.550610+00:00",
+  "generated_utc": "2026-12-08T18:21:26.080535+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
-  "channels_with_real_programmes": 41,
-  "programmes": 3104,
+  "channels_with_real_programmes": 43,
+  "programmes": 2997,
   "programmes_by_source": {
-    "Arabic elCinema": 610,
-    "IPTV EPG Egypt": 602,
-    "nilesat-grab.xml": 1892
+    "Arabic elCinema": 627,
+    "IPTV EPG Egypt": 791,
+    "nilesat-grab.xml": 1579
   },
   "feed_errors": {},
   "uncovered_names": [
@@ -41,7 +41,6 @@
     "AL Resala",
     "AL SABAH",
     "AL SALAM TV",
-    "AL SHARQIYA HD",
     "AL SHARQIYA NEWS HD",
     "AL SHASHA ALWAN",
     "AL SHASHA CINEMA",
@@ -50,7 +49,6 @@
     "AL SHASHA HEKAYAT",
     "AL SHASHA MOSLSLAT",
     "AL SIRAT TV",
-    "AL SUMARIA HD",
     "AL Shams",
     "AL THAQALAYN TV",
     "AL-AKHBAR",
@@ -492,8 +490,7 @@
     "Misr Al Zera3eya",
     "Misr ElBald",
     "Misr Quran Kareem",
-    "Mix Bel Araby",
-    "Mix One",
+    "Mix",
     "Modern Mti",
     "Moga Cinema",
     "Moga Comedy",
@@ -533,6 +530,7 @@
     "Oman TV General SD",
     "Oman TV Live HD",
     "Oman TV Sport HD",
+    "One Movies",
     "Oyoun AlWatan",
     "PAYAM TV HD",
     "Palestine",
