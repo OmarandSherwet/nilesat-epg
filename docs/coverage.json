@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-08T18:21:26.080535+00:00",
+  "generated_utc": "2026-12-09T11:17:23.979949+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
   "channels_with_real_programmes": 43,
-  "programmes": 2997,
+  "programmes": 3214,
   "programmes_by_source": {
-    "Arabic elCinema": 627,
-    "IPTV EPG Egypt": 791,
-    "nilesat-grab.xml": 1579
+    "Arabic elCinema": 826,
+    "IPTV EPG Egypt": 697,
+    "nilesat-grab.xml": 1691
   },
   "feed_errors": {},
   "uncovered_names": [
