@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-09T11:17:23.979949+00:00",
+  "generated_utc": "2026-12-10T03:00:03.609212+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
-  "channels_with_real_programmes": 43,
-  "programmes": 3214,
+  "channels_with_real_programmes": 42,
+  "programmes": 2839,
   "programmes_by_source": {
-    "Arabic elCinema": 826,
-    "IPTV EPG Egypt": 697,
-    "nilesat-grab.xml": 1691
+    "Arabic elCinema": 492,
+    "IPTV EPG Egypt": 578,
+    "nilesat-grab.xml": 1769
   },
   "feed_errors": {},
   "uncovered_names": [
@@ -589,6 +589,7 @@
     "SUBORO TV",
     "SUHAIL TV",
     "SYRIA TV HD",
+    "Sada El Balad",
     "Sada El Balad 2",
     "Sada ElBalad 3",
     "Sahar Kurdi",
