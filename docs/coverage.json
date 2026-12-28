@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-27T22:16:08.050178+00:00",
+  "generated_utc": "2026-12-28T06:25:17.138380+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
   "channels_with_real_programmes": 204,
-  "programmes": 13571,
+  "programmes": 16583,
   "programmes_by_source": {
-    "IPTV EPG Egypt": 1411,
-    "IPTV EPG Saudi": 313,
-    "IPTV EPG UAE": 11216,
-    "nilesat-grab.xml": 631
+    "IPTV EPG Egypt": 725,
+    "IPTV EPG Saudi": 539,
+    "IPTV EPG UAE": 14507,
+    "nilesat-grab.xml": 812
   },
   "feed_errors": {},
   "uncovered_names": [
