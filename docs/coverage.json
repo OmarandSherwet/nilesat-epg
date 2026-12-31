@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-31T06:16:49.814905+00:00",
+  "generated_utc": "2026-12-31T14:38:26.328934+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
-  "channels_with_real_programmes": 45,
-  "programmes": 3356,
+  "channels_with_real_programmes": 43,
+  "programmes": 3104,
   "programmes_by_source": {
-    "Arabic elCinema": 1035,
-    "IPTV EPG Egypt": 597,
-    "nilesat-grab.xml": 1724
+    "Arabic elCinema": 988,
+    "IPTV EPG Egypt": 521,
+    "nilesat-grab.xml": 1595
   },
   "feed_errors": {
     "IPTV EPG UAE": "HTTP Error 404: Not Found"
@@ -492,6 +492,7 @@
     "Misr Al Zera3eya",
     "Misr ElBald",
     "Misr Quran Kareem",
+    "Mix",
     "Modern Mti",
     "Moga Cinema",
     "Moga Comedy",
@@ -531,6 +532,7 @@
     "Oman TV General SD",
     "Oman TV Live HD",
     "Oman TV Sport HD",
+    "One Movies",
     "Oyoun AlWatan",
     "PAYAM TV HD",
     "Palestine",
