@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2027-01-02T06:07:23.341658+00:00",
+  "generated_utc": "2027-01-02T13:40:43.127886+00:00",
   "receiver_services": 740,
   "unique_channel_names": 679,
   "channels_with_real_programmes": 43,
-  "programmes": 3532,
+  "programmes": 3509,
   "programmes_by_source": {
-    "Arabic elCinema": 960,
-    "IPTV EPG Egypt": 772,
-    "nilesat-grab.xml": 1800
+    "Arabic elCinema": 934,
+    "IPTV EPG Egypt": 916,
+    "nilesat-grab.xml": 1659
   },
   "feed_errors": {
     "IPTV EPG UAE": "HTTP Error 404: Not Found"
